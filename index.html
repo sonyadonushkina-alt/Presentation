@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Метатеги (пункт 6) -->
+    <meta name="description" content="Экологичное цифровое чтение. Переходите на электронные книги, сохраняйте деревья и снижайте углеродный след. Цифровая библиотека с тысячами книг.">
+    <meta name="keywords" content="электронные книги, экологичное чтение, цифровая библиотека, устойчивое развитие, электронные учебники, сохранить деревья">
+    
+    <title>EcoRead - Экологичное цифровое чтение</title>
+    
+    <!-- Favicon (пункт 5) -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    
+    <!-- Font Awesome (пункт 3) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+    <!-- Новая шапка: лого сверху, под ним только три кнопки -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-book-open logo-icon"></i>
+                <span>EcoRead</span>
+            </div>
+            
+            <!-- Контейнер с тремя кнопками -->
+            <div class="nav-buttons" id="navButtons">
+                <button class="nav-btn" onclick="scrollToSection('read')">О чтении</button>
+                <button class="nav-btn" onclick="scrollToSection('slider')">Преимущества</button>
+                <button class="nav-btn" onclick="scrollToSection('cta')">Начать</button>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главная секция с фото слева -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-image">
+                <!-- Фото для герой-секции -->
+                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Человек читает книгу на планшете в парке">
+            </div>
+            
+            <div class="hero-content">
+                <h1>Читай экологично</h1>
+                <p>Цифровые книги — важный шаг к устойчивому будущему. Присоединяйтесь к движению за экологичное чтение и помогайте сохранять планету, не отказываясь от любимых книг.</p>
+                <p>Наше приложение объединяет более 50 000 читателей по всему миру, которые уже сэкономили более 10 000 деревьев, перейдя на цифровой формат.</p>   
+                <a href="#cta" class="btn btn-secondary">Начать сейчас</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Read с фото слева -->
+    <section class="read-section" id="read">
+        <div class="container read-container">
+            <div class="read-image">
+                <!-- Фото для секции Read -->
+                <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1076&q=80" alt="Электронные книги на разных устройствах">
+            </div>
+            
+            <div class="read-content">
+                <h2>Почему цифровое чтение — это экологично?</h2>
+                
+                <p>Ежегодно для производства бумажных книг вырубаются миллионы деревьев, а процесс их изготовления требует огромного количества воды и энергии. Цифровые книги полностью исключают эту нагрузку на окружающую среду.</p>
+                
+                <p>Исследования показывают, что углеродный след от производства и чтения одной электронной книги в 10 раз меньше, чем у бумажного аналога. Уже после прочтения 20-30 книг электронное устройство окупает свой экологический след.</p>
+                
+                <p>Цифровые библиотеки обеспечивают мгновенный доступ к тысячам произведений без необходимости физической доставки, что дополнительно снижает выбросы CO₂ от транспортировки.</p>
+                
+                <div class="read-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">1 дерево</div>
+                        <div class="stat-text">сохраняется на каждые 50 электронных книг</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">-90%</div>
+                        <div class="stat-text">углеродного следа по сравнению с бумажными книгами</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">0 отходов</div>
+                        <div class="stat-text">никакой макулатуры и упаковки</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Slider -->
+    <section class="slider-section" id="slider">
+        <div class="container">
+            <h2>Преимущества экологичного чтения</h2>
+            
+            <div class="slider-container">
+                <div class="slider" id="slider">
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Сохранение лесов</h3>
+                        <p>Каждая прочитанная электронная книга спасает деревья от вырубки. За год активный читатель может сохранить целое дерево, перейдя на цифровой формат.</p>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Экономия воды</h3>
+                        <p>Производство бумаги — один из самых водоемких процессов. Цифровые книги полностью исключают потребление воды в производственном цикле.</p>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Снижение энергозатрат</h3>
+                        <p>Электронные книги требуют меньше энергии на производство и распространение по сравнению с традиционными бумажными изданиями.</p>
+                    </div>
+                    
+                    <div class="slide">
+                        <div class="slide-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Отсутствие транспортировки</h3>
+                        <p>Мгновенная доставка по всему миру без выбросов CO₂ от транспорта. Книги доступны в любой точке планеты за несколько секунд.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="slider-dots" id="sliderDots">
+                    <!-- Точки будут сгенерированы через JavaScript -->
+                </div>
+                
+                <button class="slider-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция призыва к действию -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <h2>Присоединяйтесь к движению экологичного чтения</h2>
+            <p>Начните свой путь к устойчивому развитию уже сегодня. Скачайте наше приложение и получите доступ к библиотеке из 50 000+ электронных книг бесплатно на первый месяц.</p>
+            <a href="#" class="btn">Скачать приложение</a>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-book-open"></i>
+                        EcoRead
+                    </div>
+                    <p>Платформа для экологичного чтения. Мы верим, что технологии и образование могут сделать мир лучше.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#read">О чтении</a></li>
+                        <li><a href="#slider">Преимущества</a></li>
+                        <li><a href="#cta">Начать</a></li>
+                        <li><a href="#">Блог</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Ресурсы</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Исследования</a></li>
+                        <li><a href="#">Статистика</a></li>
+                        <li><a href="#">Партнеры</a></li>
+                        <li><a href="#">Для библиотек</a></li>
+                        <li><a href="#">Для издателей</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@ecoread.com</li>
+                        <li><i class="fas fa-phone"></i> +375 (33) 123-45-67</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Минск, ул. Экологичная, 15</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 EcoRead. Все права защищены. Мы заботимся о планете.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Функция для плавной прокрутки к секциям
+        function scrollToSection(sectionId) {
+            const targetElement = document.getElementById(sectionId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+                
+                // Закрытие мобильного меню после клика
+                if (window.innerWidth <= 768) {
+                    navButtons.classList.remove('active');
+                    hamburger.classList.remove('active');
+                }
+            }
+        }
+        
+        // Мобильное меню для кнопок
+        const hamburger = document.getElementById('hamburger');
+        const navButtons = document.getElementById('navButtons');
+        
+        hamburger.addEventListener('click', () => {
+            navButtons.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // Слайдер (Slider - пункт 1)
+        const slider = document.querySelector('.slider');
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const sliderDots = document.getElementById('sliderDots');
+        
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+        
+        // Создание точек для слайдера
+        for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (i === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(i));
+            sliderDots.appendChild(dot);
+        }
+        
+        const dots = document.querySelectorAll('.dot');
+        
+        // Функция перехода к определенному слайду
+        function goToSlide(n) {
+            currentSlide = (n + totalSlides) % totalSlides;
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            // Обновление активной точки
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+        
+        // Следующий слайд
+        function nextSlide() {
+            goToSlide(currentSlide + 1);
+        }
+        
+        // Предыдущий слайд
+        function prevSlide() {
+            goToSlide(currentSlide - 1);
+        }
+        
+        // Автопереключение слайдов
+        let slideInterval = setInterval(nextSlide, 5000);
+        
+        // Остановка автопереключения при наведении на слайдер
+        slider.addEventListener('mouseenter', () => {
+            clearInterval(slideInterval);
+        });
+        
+        // Возобновление автопереключения при уходе мыши
+        slider.addEventListener('mouseleave', () => {
+            slideInterval = setInterval(nextSlide, 5000);
+        });
+        
+        // Обработчики кнопок
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+        
+        // Плавная прокрутка для якорных ссылок
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href').substring(1);
+                if (!targetId) return;
+                
+                scrollToSection(targetId);
+            });
+        });
+        
+    </script>
+</body>
+</html>
